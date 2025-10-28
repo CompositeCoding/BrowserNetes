@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" style="height: 100%;">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CheerpX Test</title>
+    <script src="https://cxrtnc.leaningtech.com/1.1.5/cx.js"></script>
+    <script type="module">
+      var blockDevice = await CheerpX.HttpBytesDevice.create("/cheerpXImage.ext2");
+      var overlayDevice = await CheerpX.OverlayDevice.create(
+        blockDevice,
+        await CheerpX.IDBDevice.create("block1")
+      );
+      const cx = await CheerpX.Linux.create({
+        mounts: [{ type: "ext2", path: "/", dev: overlayDevice }],
+      });
+      cx.setConsole(document.getElementById("console"));
+      await cx.run("/bin/bash", ["--login"], {
+        env: [
+          "HOME=/home",
+          "USER=user",
+          "SHELL=/bin/bash",
+          "EDITOR=vim",
+          "LANG=en_US.UTF-8",
+          "LC_ALL=C",
+        ],
+        cwd: "/home/user",
+        uid: 1000,
+        gid: 1000,
+      });
+    </script>
+  </head>
+  <body style="height: 100%; background: black;">
+        hello
+        <pre id="console" style="height: 100%;"></pre>
+  </body>
+</html>

@@ -1,10 +1,9 @@
-FROM --platform=i386 docker.io/i386/debian:bookworm
+FROM --platform=i386 docker.io/i386/debian:bookworm-slim
 ARG DEBIAN_FRONTEND=noninteractive
 
-RUN apt-get update && apt-get -y upgrade && apt-get -y install curl
+RUN useradd -m user && echo "user:password" | chpasswd
+RUN echo 'root:password' | chpasswd
+RUN apt-get update && apt-get -y upgrade
 
-RUN curl -LO https://storage.googleapis.com/kubernetes-release/release/`curl -s https://storage.googleapis.com/kubernetes-release/release/stable.txt`/bin/linux/386/kubectl
-RUN chown -x ./kubectl
-RUN mv ./kubectl /bin/kubectl
-
-CMD [ "/bin/bash" ]
+COPY ./386/kubectl /bin/kubectl
+COPY ./golib/main /bin/main

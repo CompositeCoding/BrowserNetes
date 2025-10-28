@@ -1,0 +1,237 @@
+2025/10/27 02:18:48 [notice] 24808#24808: using the "epoll" event method
+2025/10/27 02:18:48 [notice] 24808#24808: nginx/1.26.3
+2025/10/27 02:18:48 [notice] 24808#24808: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/27 02:18:48 [notice] 24808#24808: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/27 02:18:48 [notice] 24808#24808: start worker processes
+2025/10/27 02:18:48 [notice] 24808#24808: start worker process 24809
+2025/10/27 02:19:25 [notice] 24808#24808: signal 2 (SIGINT) received, exiting
+2025/10/27 02:19:25 [notice] 24809#24809: signal 2 (SIGINT) received, exiting
+2025/10/27 02:19:25 [notice] 24809#24809: exiting
+2025/10/27 02:19:25 [notice] 24809#24809: exit
+2025/10/27 02:19:25 [notice] 24808#24808: signal 17 (SIGCHLD) received from 24809
+2025/10/27 02:19:25 [notice] 24808#24808: worker process 24809 exited with code 0
+2025/10/27 02:19:25 [notice] 24808#24808: exit
+2025/10/27 02:19:34 [notice] 24936#24936: using the "epoll" event method
+2025/10/27 02:19:34 [notice] 24936#24936: nginx/1.26.3
+2025/10/27 02:19:34 [notice] 24936#24936: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/27 02:19:34 [notice] 24936#24936: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/27 02:19:34 [notice] 24936#24936: start worker processes
+2025/10/27 02:19:34 [notice] 24936#24936: start worker process 24937
+2025/10/27 02:33:43 [notice] 24936#24936: signal 2 (SIGINT) received, exiting
+2025/10/27 02:33:43 [notice] 24937#24937: signal 2 (SIGINT) received, exiting
+2025/10/27 02:33:43 [info] 24937#24937: epoll_wait() failed (4: Interrupted system call)
+2025/10/27 02:33:43 [notice] 24937#24937: exiting
+2025/10/27 02:33:43 [notice] 24937#24937: exit
+2025/10/27 02:33:43 [notice] 24936#24936: signal 17 (SIGCHLD) received from 24937
+2025/10/27 02:33:43 [notice] 24936#24936: worker process 24937 exited with code 0
+2025/10/27 02:33:43 [notice] 24936#24936: exit
+2025/10/27 02:33:46 [notice] 29134#29134: using the "epoll" event method
+2025/10/27 02:33:46 [notice] 29134#29134: nginx/1.26.3
+2025/10/27 02:33:46 [notice] 29134#29134: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/27 02:33:46 [notice] 29134#29134: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/27 02:33:46 [notice] 29134#29134: start worker processes
+2025/10/27 02:33:46 [notice] 29134#29134: start worker process 29135
+2025/10/27 03:27:52 [notice] 29134#29134: signal 28 (SIGWINCH) received
+2025/10/27 03:27:52 [notice] 29134#29134: signal 28 (SIGWINCH) received from 29131
+2025/10/27 03:27:52 [notice] 29135#29135: signal 28 (SIGWINCH) received
+2025/10/27 03:27:52 [info] 29135#29135: epoll_wait() failed (4: Interrupted system call)
+2025/10/27 03:27:52 [notice] 29135#29135: signal 28 (SIGWINCH) received
+2025/10/27 03:27:52 [info] 29135#29135: epoll_wait() failed (4: Interrupted system call)
+2025/10/27 03:27:52 [notice] 29134#29134: signal 28 (SIGWINCH) received
+2025/10/27 03:27:52 [notice] 29135#29135: signal 28 (SIGWINCH) received from 29131
+2025/10/27 03:27:52 [info] 29135#29135: epoll_wait() failed (4: Interrupted system call)
+2025/10/27 03:27:52 [notice] 29134#29134: signal 28 (SIGWINCH) received from 29131
+2025/10/27 03:28:38 [notice] 29135#29135: signal 2 (SIGINT) received, exiting
+2025/10/27 03:28:38 [info] 29135#29135: epoll_wait() failed (4: Interrupted system call)
+2025/10/27 03:28:38 [notice] 29135#29135: exiting
+2025/10/27 03:28:38 [notice] 29135#29135: exit
+2025/10/27 03:28:38 [notice] 29134#29134: signal 17 (SIGCHLD) received from 29135
+2025/10/27 03:28:38 [notice] 29134#29134: worker process 29135 exited with code 0
+2025/10/27 03:28:38 [notice] 29134#29134: signal 2 (SIGINT) received, exiting
+2025/10/27 03:28:38 [notice] 29134#29134: exit
+2025/10/28 00:47:39 [notice] 102296#102296: using the "epoll" event method
+2025/10/28 00:47:39 [notice] 102296#102296: nginx/1.26.3
+2025/10/28 00:47:39 [notice] 102296#102296: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/28 00:47:39 [notice] 102296#102296: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/28 00:47:39 [notice] 102296#102296: start worker processes
+2025/10/28 00:47:39 [notice] 102296#102296: start worker process 102297
+2025/10/28 01:03:53 [notice] 102297#102297: signal 2 (SIGINT) received, exiting
+2025/10/28 01:03:53 [info] 102297#102297: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:03:53 [notice] 102297#102297: exiting
+2025/10/28 01:03:53 [notice] 102297#102297: exit
+2025/10/28 01:03:53 [notice] 102296#102296: signal 2 (SIGINT) received, exiting
+2025/10/28 01:03:53 [notice] 102296#102296: signal 17 (SIGCHLD) received from 102297
+2025/10/28 01:03:53 [notice] 102296#102296: worker process 102297 exited with code 0
+2025/10/28 01:03:53 [notice] 102296#102296: exit
+2025/10/28 01:05:08 [notice] 103491#103491: using the "epoll" event method
+2025/10/28 01:05:08 [notice] 103491#103491: nginx/1.26.3
+2025/10/28 01:05:08 [notice] 103491#103491: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/28 01:05:08 [notice] 103491#103491: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/28 01:05:08 [notice] 103491#103491: start worker processes
+2025/10/28 01:05:08 [notice] 103491#103491: start worker process 103492
+2025/10/28 01:07:55 [notice] 103492#103492: signal 2 (SIGINT) received, exiting
+2025/10/28 01:07:55 [info] 103492#103492: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:07:55 [notice] 103492#103492: exiting
+2025/10/28 01:07:55 [notice] 103492#103492: exit
+2025/10/28 01:07:55 [notice] 103491#103491: signal 17 (SIGCHLD) received from 103492
+2025/10/28 01:07:55 [notice] 103491#103491: worker process 103492 exited with code 0
+2025/10/28 01:07:55 [notice] 103491#103491: signal 2 (SIGINT) received, exiting
+2025/10/28 01:07:55 [notice] 103491#103491: exit
+2025/10/28 01:08:53 [notice] 103706#103706: using the "epoll" event method
+2025/10/28 01:08:53 [notice] 103706#103706: nginx/1.26.3
+2025/10/28 01:08:53 [notice] 103706#103706: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/28 01:08:53 [notice] 103706#103706: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/28 01:08:53 [notice] 103706#103706: start worker processes
+2025/10/28 01:08:53 [notice] 103706#103706: start worker process 103707
+2025/10/28 01:11:47 [notice] 103706#103706: signal 2 (SIGINT) received, exiting
+2025/10/28 01:11:47 [notice] 103707#103707: signal 2 (SIGINT) received, exiting
+2025/10/28 01:11:47 [notice] 103707#103707: exiting
+2025/10/28 01:11:47 [notice] 103707#103707: exit
+2025/10/28 01:11:47 [notice] 103706#103706: signal 17 (SIGCHLD) received from 103707
+2025/10/28 01:11:47 [notice] 103706#103706: worker process 103707 exited with code 0
+2025/10/28 01:11:47 [notice] 103706#103706: exit
+2025/10/28 01:11:52 [notice] 103811#103811: using the "epoll" event method
+2025/10/28 01:11:52 [notice] 103811#103811: nginx/1.26.3
+2025/10/28 01:11:52 [notice] 103811#103811: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/28 01:11:52 [notice] 103811#103811: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/28 01:11:52 [notice] 103811#103811: start worker processes
+2025/10/28 01:11:52 [notice] 103811#103811: start worker process 103812
+2025/10/28 01:15:57 [notice] 103811#103811: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [notice] 103812#103812: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [info] 103812#103812: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:15:57 [notice] 103812#103812: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [notice] 103811#103811: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [info] 103812#103812: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:15:57 [notice] 103812#103812: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [info] 103812#103812: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:15:57 [notice] 103812#103812: signal 28 (SIGWINCH) received from 103808
+2025/10/28 01:15:57 [info] 103812#103812: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:15:57 [notice] 103812#103812: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [info] 103812#103812: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:15:57 [notice] 103811#103811: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [notice] 103811#103811: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [notice] 103811#103811: signal 28 (SIGWINCH) received from 103808
+2025/10/28 01:15:57 [notice] 103812#103812: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [info] 103812#103812: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:15:57 [notice] 103811#103811: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [notice] 103811#103811: signal 28 (SIGWINCH) received from 103808
+2025/10/28 01:15:57 [notice] 103812#103812: signal 28 (SIGWINCH) received
+2025/10/28 01:15:57 [info] 103812#103812: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:16:02 [notice] 103811#103811: signal 1 (SIGHUP) received from 103810, reconfiguring
+2025/10/28 01:16:02 [notice] 103812#103812: signal 1 (SIGHUP) received from 103810, ignoring
+2025/10/28 01:16:02 [info] 103812#103812: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:16:02 [notice] 103811#103811: reconfiguring
+2025/10/28 01:16:02 [notice] 103811#103811: using the "epoll" event method
+2025/10/28 01:16:02 [notice] 103811#103811: start worker processes
+2025/10/28 01:16:02 [notice] 103811#103811: start worker process 103878
+2025/10/28 01:16:02 [notice] 103812#103812: gracefully shutting down
+2025/10/28 01:16:02 [notice] 103812#103812: exiting
+2025/10/28 01:16:02 [notice] 103812#103812: exit
+2025/10/28 01:16:02 [notice] 103811#103811: signal 17 (SIGCHLD) received from 103812
+2025/10/28 01:16:02 [notice] 103811#103811: worker process 103812 exited with code 0
+2025/10/28 01:16:02 [notice] 103811#103811: signal 29 (SIGIO) received
+2025/10/28 01:16:02 [notice] 103811#103811: signal 1 (SIGHUP) received from 103808, reconfiguring
+2025/10/28 01:16:02 [notice] 103811#103811: reconfiguring
+2025/10/28 01:16:02 [notice] 103878#103878: signal 1 (SIGHUP) received from 103810, ignoring
+2025/10/28 01:16:02 [info] 103878#103878: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:16:02 [notice] 103811#103811: using the "epoll" event method
+2025/10/28 01:16:02 [notice] 103811#103811: start worker processes
+2025/10/28 01:16:02 [notice] 103811#103811: start worker process 103879
+2025/10/28 01:16:02 [notice] 103878#103878: gracefully shutting down
+2025/10/28 01:16:02 [notice] 103878#103878: exiting
+2025/10/28 01:16:02 [notice] 103878#103878: exit
+2025/10/28 01:16:02 [notice] 103811#103811: signal 17 (SIGCHLD) received from 103878
+2025/10/28 01:16:02 [notice] 103811#103811: worker process 103878 exited with code 0
+2025/10/28 01:16:02 [notice] 103811#103811: signal 29 (SIGIO) received
+2025/10/28 01:24:04 [emerg] 104968#104968: bind() to 0.0.0.0:8080 failed (98: Address already in use)
+2025/10/28 01:24:04 [notice] 104968#104968: try again to bind() after 500ms
+2025/10/28 01:24:04 [emerg] 104968#104968: bind() to 0.0.0.0:8080 failed (98: Address already in use)
+2025/10/28 01:24:04 [notice] 104968#104968: try again to bind() after 500ms
+2025/10/28 01:24:04 [emerg] 104968#104968: bind() to 0.0.0.0:8080 failed (98: Address already in use)
+2025/10/28 01:24:04 [notice] 104968#104968: try again to bind() after 500ms
+2025/10/28 01:26:07 [notice] 103879#103879: signal 15 (SIGTERM) received from 105265, exiting
+2025/10/28 01:26:07 [info] 103879#103879: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:26:07 [notice] 103879#103879: exiting
+2025/10/28 01:26:07 [notice] 103879#103879: exit
+2025/10/28 01:26:07 [notice] 103811#103811: signal 17 (SIGCHLD) received from 103879
+2025/10/28 01:26:07 [notice] 103811#103811: worker process 103879 exited with code 0
+2025/10/28 01:26:07 [notice] 103811#103811: start worker process 105266
+2025/10/28 01:26:31 [notice] 103811#103811: signal 15 (SIGTERM) received from 105363, exiting
+2025/10/28 01:26:31 [notice] 105266#105266: exiting
+2025/10/28 01:26:31 [notice] 105266#105266: exit
+2025/10/28 01:26:31 [notice] 103811#103811: signal 17 (SIGCHLD) received from 105266
+2025/10/28 01:26:31 [notice] 103811#103811: worker process 105266 exited with code 0
+2025/10/28 01:26:31 [notice] 103811#103811: exit
+2025/10/28 01:26:41 [notice] 105402#105402: using the "epoll" event method
+2025/10/28 01:26:41 [notice] 105402#105402: nginx/1.26.3
+2025/10/28 01:26:41 [notice] 105402#105402: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/28 01:26:41 [notice] 105402#105402: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/28 01:26:41 [notice] 105402#105402: start worker processes
+2025/10/28 01:26:41 [notice] 105402#105402: start worker process 105403
+2025/10/28 01:26:46 [notice] 105403#105403: signal 2 (SIGINT) received, exiting
+2025/10/28 01:26:46 [info] 105403#105403: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:26:46 [notice] 105403#105403: exiting
+2025/10/28 01:26:46 [notice] 105402#105402: signal 2 (SIGINT) received, exiting
+2025/10/28 01:26:46 [notice] 105403#105403: exit
+2025/10/28 01:26:46 [notice] 105402#105402: signal 17 (SIGCHLD) received from 105403
+2025/10/28 01:26:46 [notice] 105402#105402: worker process 105403 exited with code 0
+2025/10/28 01:26:46 [notice] 105402#105402: exit
+2025/10/28 01:27:55 [notice] 106175#106175: using the "epoll" event method
+2025/10/28 01:27:55 [notice] 106175#106175: nginx/1.26.3
+2025/10/28 01:27:55 [notice] 106175#106175: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/28 01:27:55 [notice] 106175#106175: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/28 01:27:55 [notice] 106175#106175: start worker processes
+2025/10/28 01:27:55 [notice] 106175#106175: start worker process 106176
+2025/10/28 01:34:46 [notice] 106176#106176: signal 28 (SIGWINCH) received
+2025/10/28 01:34:46 [info] 106176#106176: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:34:46 [notice] 106175#106175: signal 28 (SIGWINCH) received
+2025/10/28 01:45:46 [notice] 106175#106175: signal 2 (SIGINT) received, exiting
+2025/10/28 01:45:46 [notice] 106176#106176: signal 2 (SIGINT) received, exiting
+2025/10/28 01:45:46 [info] 106176#106176: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:45:46 [notice] 106176#106176: exiting
+2025/10/28 01:45:46 [notice] 106176#106176: exit
+2025/10/28 01:45:46 [notice] 106175#106175: signal 17 (SIGCHLD) received from 106176
+2025/10/28 01:45:46 [notice] 106175#106175: worker process 106176 exited with code 0
+2025/10/28 01:45:46 [notice] 106175#106175: exit
+2025/10/28 01:46:29 [notice] 107981#107981: using the "epoll" event method
+2025/10/28 01:46:29 [notice] 107981#107981: nginx/1.26.3
+2025/10/28 01:46:29 [notice] 107981#107981: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/28 01:46:29 [notice] 107981#107981: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/28 01:46:29 [notice] 107981#107981: start worker processes
+2025/10/28 01:46:29 [notice] 107981#107981: start worker process 107982
+2025/10/28 01:48:01 [notice] 107982#107982: signal 2 (SIGINT) received, exiting
+2025/10/28 01:48:01 [info] 107982#107982: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:48:01 [notice] 107982#107982: exiting
+2025/10/28 01:48:01 [notice] 107982#107982: exit
+2025/10/28 01:48:01 [notice] 107981#107981: signal 2 (SIGINT) received, exiting
+2025/10/28 01:48:01 [notice] 107981#107981: signal 17 (SIGCHLD) received from 107982
+2025/10/28 01:48:01 [notice] 107981#107981: worker process 107982 exited with code 0
+2025/10/28 01:48:01 [notice] 107981#107981: exit
+2025/10/28 01:50:18 [notice] 109418#109418: using the "epoll" event method
+2025/10/28 01:50:18 [notice] 109418#109418: nginx/1.26.3
+2025/10/28 01:50:18 [notice] 109418#109418: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/28 01:50:18 [notice] 109418#109418: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/28 01:50:18 [notice] 109418#109418: start worker processes
+2025/10/28 01:50:18 [notice] 109418#109418: start worker process 109419
+2025/10/28 01:51:49 [notice] 109419#109419: signal 2 (SIGINT) received, exiting
+2025/10/28 01:51:49 [info] 109419#109419: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 01:51:49 [notice] 109419#109419: exiting
+2025/10/28 01:51:49 [notice] 109419#109419: exit
+2025/10/28 01:51:49 [notice] 109418#109418: signal 2 (SIGINT) received, exiting
+2025/10/28 01:51:49 [notice] 109418#109418: signal 17 (SIGCHLD) received from 109419
+2025/10/28 01:51:49 [notice] 109418#109418: worker process 109419 exited with code 0
+2025/10/28 01:51:49 [notice] 109418#109418: exit
+2025/10/28 01:52:59 [notice] 110375#110375: using the "epoll" event method
+2025/10/28 01:52:59 [notice] 110375#110375: nginx/1.26.3
+2025/10/28 01:52:59 [notice] 110375#110375: OS: Linux 6.12.41+deb13-cloud-amd64
+2025/10/28 01:52:59 [notice] 110375#110375: getrlimit(RLIMIT_NOFILE): 524288:524288
+2025/10/28 01:52:59 [notice] 110375#110375: start worker processes
+2025/10/28 01:52:59 [notice] 110375#110375: start worker process 110376
+2025/10/28 02:17:25 [notice] 110376#110376: signal 2 (SIGINT) received, exiting
+2025/10/28 02:17:25 [notice] 110375#110375: signal 2 (SIGINT) received, exiting
+2025/10/28 02:17:25 [info] 110376#110376: epoll_wait() failed (4: Interrupted system call)
+2025/10/28 02:17:25 [notice] 110376#110376: exiting
+2025/10/28 02:17:25 [notice] 110376#110376: exit
+2025/10/28 02:17:25 [notice] 110375#110375: signal 17 (SIGCHLD) received from 110376
+2025/10/28 02:17:25 [notice] 110375#110375: worker process 110376 exited with code 0
+2025/10/28 02:17:25 [notice] 110375#110375: exit
